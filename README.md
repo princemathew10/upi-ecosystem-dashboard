@@ -1,5 +1,7 @@
 # India UPI Ecosystem Analytics Dashboard (Oct 2025 – Nov 2026)
 
+**[Live Interactive Dashboard → princemathew10.github.io/upi-ecosystem-dashboard](https://princemathew10.github.io/upi-ecosystem-dashboard/)**
+
 An interactive, portfolio-grade analytics dashboard examining 14 months of **NPCI UPI Ecosystem Statistics** across **110 apps**, **57 remitter banks**, and **34 merchant categories (MCC)**. Built to showcase end-to-end **Data Analytics & AI-Augmented Engineering** skills — from star-schema normalization and statistical modeling to interactive executive visualization.
 
 ---
